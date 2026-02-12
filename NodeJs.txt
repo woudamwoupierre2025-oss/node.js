@@ -1,0 +1,39 @@
+1)	Pour accerder au bureau : Desktop 
+2)	pour creer un dossier : mr nomdudossier
+3)	accerde au dossier creer : cd 
+
+4)	Pour declarer un tabeau avec les crochets
+	const tab = [1, 2, 3, 4, 5];
+	console.log(tab);
+
+5)	Pour ajouter un element a la fin d'un tableau
+	tab.push("Autres nombres");
+	console.log(tab);
+
+5)	node objetsGlobaux
+	Sont des objets qui sont dsiponible 
+
+6)	les modules
+	require: cest pour impoter un file dans un autre
+	
+	module.exports = { etudiants, cours };
+
+
+
+
+7)	Comment creer un server sur Node.js
+
+const http = require('http');
+
+const server = http.createServer((req, res) => {
+    console.log("Requête reçue : ");
+})
+server.listen(3000, "localhost",() => {
+    console.log("Serveur démarré sur le port 3000");
+})
+
+8)  npm install morgan
+	
+	morgan : bibliothèque qui affiche les requêtes HTTP reçues par le serveur
+
+
